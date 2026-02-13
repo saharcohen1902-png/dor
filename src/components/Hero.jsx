@@ -3,9 +3,19 @@ import { Phone } from 'lucide-react';
 export default function Hero() {
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
-      {/* Background Image */}
+      {/* Background Image - Mobile */}
       <div
-        className="absolute inset-0 bg-cover bg-no-repeat"
+        className="absolute inset-0 bg-cover bg-no-repeat md:hidden"
+        style={{
+          backgroundImage: 'url(/hero-bg-mobile.png)',
+          backgroundPosition: 'center top',
+        }}
+      >
+        <div className="absolute inset-0 bg-dark-900/70" />
+      </div>
+      {/* Background Image - Desktop */}
+      <div
+        className="absolute inset-0 bg-cover bg-no-repeat hidden md:block"
         style={{
           backgroundImage: 'url(/hero-bg.png)',
           backgroundPosition: 'center 20%',
